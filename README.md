@@ -57,7 +57,7 @@ go run main.go
 | OLLAMA_MODEL           | qwen2.5:7b             | LLM 模型        |
 | OLLAMA_EMBEDDING_MODEL | nomic-embed-text       | Embedding 模型  |
 | OLLAMA_HOST            | http://localhost:11434 | Ollama 服务地址 |
-| PORT                   | 8080                   | 服务端口        |
+| PORT                   | 8081                   | 服务端口        |
 
 ### 使用其他模型
 
